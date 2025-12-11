@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LCCS Project 2026 · Forests, Climate & Biodiversity</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+        content="High-quality student guide for the Leaving Certificate Computer Science Project 2026 – Forests, Climate Change & Biodiversity." />
+  <link rel="stylesheet" href="styles.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="theme-dark">
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header class="app-header" aria-label="Site header">
+  <div class="app-header-inner">
+    <div class="brand">
+      <div class="logo-mark" aria-hidden="true">
+        <img src="ETSSW Logo (Transparent).png" alt="ETSS Wicklow school crest"width=25>
+      </div>
+      <div class="brand-text">
+        <h1>ETSS Wicklow · LCCS Project 2026</h1>
+        <p>Forests · Climate Change · Biodiversity</p>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <div class="meta-pill">
+        <span class="meta-label">Teacher</span>
+        <span class="meta-value">Ali Aziz</span>
+      </div>
+      <div class="meta-pill">
+        <span class="meta-label">Deadline</span>
+        <span class="meta-value">Thu 19 March 2026</span>
+      </div>
+      <div class="meta-pill meta-pill--accent">
+        <span class="meta-label">Marks</span>
+        <span class="meta-value">90 Coursework</span>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Toggle light or dark theme">
+        <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">🌙</span>
+        <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀️</span>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false"
+              aria-controls="primary-nav">
+        ☰ Menu
+      </button>
+    </div>
+  </div>
+
+  <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#requirements-basic">Basic Requirements</a></li>
+      <li><a href="#requirements-advanced">Advanced (HL)</a></li>
+      <li><a href="#report-breakdown">Report &amp; Marks</a></li>
+      <li><a href="#coursework-sections">Sections Guide</a></li>
+      <li><a href="#startup-plan">Getting Started</a></li>
+      <li><a href="#ai-libraries">AI &amp; Libraries</a></li>
+      <li><a href="#official-brief">Official SEC Brief</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="app-shell">
+  <!-- Sidebar navigation (desktop) -->
+  <aside class="side-nav" aria-label="Section navigation">
+    <div class="side-nav__title">Project Map</div>
+    <ol class="side-nav__list">
+      <li><a href="#overview">1. Overview</a></li>
+      <li><a href="#requirements-basic">2. Basic Requirements</a></li>
+      <li><a href="#requirements-advanced">3. Advanced (HL)</a></li>
+      <li><a href="#report-breakdown">4. Report &amp; Marking</a></li>
+      <li><a href="#coursework-sections">5. Coursework Sections</a></li>
+      <li><a href="#startup-plan">6. Getting Started</a></li>
+      <li><a href="#ai-libraries">7. AI &amp; Libraries</a></li>
+      <li><a href="#official-brief">8. Official SEC Brief</a></li>
+    </ol>
+
+    <div class="progress-card" aria-label="Progress checklist">
+      <h2>Progress</h2>
+      <ol>
+        <li><span class="progress-dot"></span> Read the brief</li>
+        <li><span class="progress-dot"></span> Choose problem</li>
+        <li><span class="progress-dot"></span> Sensors picked</li>
+        <li><span class="progress-dot"></span> Model planned</li>
+        <li><span class="progress-dot"></span> System built</li>
+        <li><span class="progress-dot"></span> Report drafted</li>
+      </ol>
+      <p class="progress-hint">Tick these off as you go.</p>
+    </div>
+  </aside>
+
+  <main id="main" class="main-content">
+    <!-- HERO / OVERVIEW -->
+    <section id="overview" class="card card--hero" aria-labelledby="overview-title">
+      <div class="card-hero-main">
+        <h2 id="overview-title">1. Project Overview</h2>
+        <p class="lead">
+          Build a <strong>real embedded system</strong> using a Micro:bit,
+          collect authentic environmental data related to forests and climate,
+          and create a <strong>Python model</strong> that can simulate and
+          predict what happens under different conditions. Then, make your system
+          <strong>adaptive</strong> so it responds automatically to change.
+        </p>
+
+        <div class="pill-row">
+          <span class="pill">Embedded system</span>
+          <span class="pill">Python analytics</span>
+          <span class="pill">What-if modelling</span>
+          <span class="pill">Adaptive feedback</span>
+        </div>
+
+        <details class="callout callout--info">
+          <summary>What exactly do I have to hand up?</summary>
+          <ul>
+            <li><strong>Artefact folder</strong> – Micro:bit files, Python code, datasets, instructions to run.</li>
+            <li><strong>HTML report website</strong> – maximum <strong>2,500 words</strong>.</li>
+            <li><strong>Demo video</strong> – maximum <strong>5 minutes</strong>, clearly showing your system working.</li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="card-hero-side" aria-label="At a glance">
+        <div class="stat">
+          <div class="stat__label">Coursework Marks</div>
+          <div class="stat__value">90</div>
+          <div class="stat__hint">Counts significantly towards your final grade.</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">Word Limit</div>
+          <div class="stat__value">2,500</div>
+          <div class="stat__hint">Use your words for evidence, not waffle.</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">Video Length</div>
+          <div class="stat__value">5 mins</div>
+          <div class="stat__hint">If it’s not in the video, you may not get marks for it.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BASIC REQUIREMENTS -->
+    <section id="requirements-basic" class="card">
+      <h2>2. Basic Requirements (Ordinary &amp; Higher Level)</h2>
+
+      <div class="grid grid-3">
+        <article class="feature">
+          <h3>2.1 Embedded System</h3>
+          <ul>
+            <li>At least <strong>one digital</strong> and <strong>one analogue</strong> input.</li>
+            <li>At least <strong>one primary output</strong> – LED, servo, buzzer etc.</li>
+            <li>Can be started or calibrated manually but runs automatically once started.</li>
+          </ul>
+        </article>
+
+        <article class="feature">
+          <h3>2.2 Data Collection</h3>
+          <ul>
+            <li>Collect real environmental data linked to forests &amp; climate.</li>
+            <li>Examples: temperature, humidity, soil moisture, light level, sound.</li>
+            <li>Store in a usable format – usually <code>CSV</code> or <code>JSON</code>.</li>
+          </ul>
+        </article>
+
+        <article class="feature">
+          <h3>2.3 Process Simulation</h3>
+          <p>Configure your system to simulate something meaningful, for example:</p>
+          <ul>
+            <li>Canopy cover vs light level</li>
+            <li>Drought cycles / soil moisture</li>
+            <li>Biodiversity or species population changes</li>
+            <li>Wildfire risk</li>
+          </ul>
+          <p>Run tests using different inputs or conditions and log the results.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ADVANCED -->
+    <section id="requirements-advanced" class="card">
+      <h2>3. Advanced Requirements (Higher Level only)</h2>
+
+      <div class="tabs" data-tabs>
+        <div class="tabs__list" role="tablist" aria-label="Advanced requirements">
+          <button role="tab" aria-selected="true" aria-controls="tab-risk"
+                  id="tab-risk-btn">3.1 Disaster Risk Model</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-whatif"
+                  id="tab-whatif-btn">3.2 What-if Simulations</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-adaptive"
+                  id="tab-adaptive-btn">3.3 Adaptive System</button>
+        </div>
+
+        <div id="tab-risk" role="tabpanel" aria-labelledby="tab-risk-btn">
+          <p>
+            Build a Python model for a <strong>forest-related disaster risk</strong>,
+            such as wildfire, drought, flooding, pest outbreak or air-quality change.
+          </p>
+          <ul>
+            <li>Use data from your embedded system (plus open-source or simulated
+                data if needed).</li>
+            <li>Implement clear logic or equations – no “magic” from AI or ML libraries.</li>
+            <li>Output a risk score, prediction, or decision your system can act on.</li>
+          </ul>
+        </div>
+
+        <div id="tab-whatif" role="tabpanel" aria-labelledby="tab-whatif-btn" hidden>
+          <p>Create and test at least <strong>two</strong> “what-if” simulations, e.g.:</p>
+          <ul>
+            <li>What if temperature increases and humidity drops (fire conditions)?</li>
+            <li>What if rainfall decreases for several days (drought)?</li>
+            <li>What if canopy cover is reduced by 40% (deforestation)?</li>
+            <li>What if tree density increases (afforestation)?</li>
+            <li>What if a species population becomes too large or too small?</li>
+          </ul>
+          <p>Show the effect on your risk model, graphs and system behaviour.</p>
+        </div>
+
+        <div id="tab-adaptive" role="tabpanel" aria-labelledby="tab-adaptive-btn" hidden>
+          <p>Make your system <strong>adaptive</strong> – it should respond automatically.</p>
+          <ul>
+            <li>Physical response: LED indicators, alarm, watering plant, moving servo.</li>
+            <li>Virtual response: adjusting model thresholds, updating predictions in
+                real time, logging warnings.</li>
+            <li>Clearly explain what triggers the response and why it makes sense.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPORT BREAKDOWN -->
+    <section id="report-breakdown" class="card">
+      <h2>4. Report Breakdown &amp; Marking (90 Marks)</h2>
+
+      <p>
+        Your report is an <strong>HTML website</strong> with a maximum of
+        <strong>2,500 words</strong>. Artefact and report folders should be separate
+        and named clearly. Use the table below as your mark-earning checklist.
+      </p>
+
+      <div class="table-wrapper">
+        <table>
+          <caption>Report sections and marks</caption>
+          <thead>
+          <tr>
+            <th scope="col">Section</th>
+            <th scope="col">Marks</th>
+            <th scope="col">Key content expected</th>
+          </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <th scope="row">Report quality &amp; layout</th>
+            <td>5</td>
+            <td>Clear structure, good UI design, readable layout, working links,
+                correct word/video limits.</td>
+          </tr>
+          <tr>
+            <th scope="row">1. Meeting the brief</th>
+            <td>27</td>
+            <td>Show how the artefact meets all basic and (if HL) advanced
+                requirements using screenshots, logs, sensor data and video.</td>
+          </tr>
+          <tr>
+            <th scope="row">2. Investigation</th>
+            <td>10</td>
+            <td>Research the environmental issue, describe existing solutions and
+                explain how this informed your design decisions.</td>
+          </tr>
+          <tr>
+            <th scope="row">3. Plan &amp; design</th>
+            <td>18</td>
+            <td>Design objectives, stakeholder needs, justification of choices and
+                a high-level architecture/flowchart of components and data flow.</td>
+          </tr>
+          <tr>
+            <th scope="row">4. Create</th>
+            <td>20</td>
+            <td>Key milestones, testing, one significant technical problem plus
+                solution, and a description of your algorithm/model.</td>
+          </tr>
+          <tr>
+            <th scope="row">5. Evaluation</th>
+            <td>10</td>
+            <td>Strengths and limitations, validation of results and justified
+                suggestions for further improvements.</td>
+          </tr>
+          <tr>
+            <th scope="row">References &amp; word count</th>
+            <td>0</td>
+            <td>Full references/bibliography and a summary of section word counts
+                and total word count.</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-2">
+        <aside class="callout callout--tip">
+          <h3>Practical tips</h3>
+          <ul>
+            <li>Your <strong>video is proof of life</strong> – if it’s not there, it may not get marks.</li>
+            <li>Use figures, diagrams and labelled screenshots instead of long paragraphs.</li>
+            <li>Write like an engineer: clear, precise, no drama – just evidence.</li>
+          </ul>
+        </aside>
+
+        <aside class="callout callout--neutral">
+          <h3>Submission checklist</h3>
+          <ol>
+            <li>Artefact folder (code, Micro:bit files, datasets, instructions).</li>
+            <li>Report website with all required sections and embedded / linked video.</li>
+            <li>References list and a summary of your word count.</li>
+          </ol>
+        </aside>
+      </div>
+
+      <h3>Suggested word counts</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+          <tr>
+            <th scope="col">Section</th>
+            <th scope="col">Limit</th>
+          </tr>
+          </thead>
+          <tbody>
+          <tr><th scope="row">Meeting the Brief</th><td>max 400 words</td></tr>
+          <tr><th scope="row">Investigation</th><td>~400 words</td></tr>
+          <tr><th scope="row">Plan &amp; Design</th><td>~600 words</td></tr>
+          <tr><th scope="row">Create</th><td>~800 words</td></tr>
+          <tr><th scope="row">Evaluation</th><td>~300 words</td></tr>
+          <tr><th scope="row">Total</th><td><strong>max 2,500 words</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- COURSEWORK SECTIONS -->
+    <section id="coursework-sections" class="card">
+      <h2>5. Coursework Sections – What to Write</h2>
+
+      <article class="accordion" data-accordion>
+        <button class="accordion__header" type="button" aria-expanded="true">
+          <span>Section 1 – Meeting the Brief</span>
+          <span class="accordion__chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="accordion__panel">
+          <h3>Video evidence (max 5 minutes)</h3>
+          <ul>
+            <li><strong>Start (~30s):</strong> introduce your project and environmental context.</li>
+            <li><strong>Middle:</strong> systematically show Basic Requirements 1–3, then Advanced 1–3 (HL).</li>
+            <li><strong>End:</strong> any extra features, if time allows.</li>
+            <li>Show clear shots of hardware, code (briefly) and outputs (LEDs, servos, Python predictions).</li>
+            <li>Use a voice-over explaining what is happening and why.</li>
+          </ul>
+
+          <h3>Write-up (~400 words)</h3>
+          <p>Summarise how your artefact meets every requirement. Describe the
+             <strong>features and behaviour</strong>, not line-by-line code.</p>
+        </div>
+      </article>
+
+      <article class="accordion" data-accordion>
+        <button class="accordion__header" type="button" aria-expanded="false">
+          <span>Section 2 – Investigation (~400 words)</span>
+          <span class="accordion__chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="accordion__panel" hidden>
+          <ol>
+            <li><strong>Context:</strong> What is the environmental problem? Use facts and references.</li>
+            <li><strong>Existing solutions:</strong> How do professionals (NASA, Coillte, etc.) tackle it?
+                Satellite imagery, sensor networks, models?</li>
+            <li><strong>Your decision:</strong> Why you chose your idea, sensors, and model approach.</li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="accordion" data-accordion>
+        <button class="accordion__header" type="button" aria-expanded="false">
+          <span>Section 3 – Plan &amp; Design (~600 words)</span>
+          <span class="accordion__chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="accordion__panel" hidden>
+          <ul>
+            <li><strong>Stakeholders:</strong> rangers, ecologists, farmers, park staff, communities.</li>
+            <li><strong>Design choices:</strong> sensors, data formats, thresholds, algorithms.</li>
+            <li><strong>System architecture diagram:</strong> Sensors → Micro:bit → Data store → Python model → Outputs.</li>
+            <li><strong>Two flowcharts:</strong> one for embedded system logic, one for Python model logic.</li>
+            <li><strong>Design evolution:</strong> ideas you considered, what changed, and why.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="accordion" data-accordion>
+        <button class="accordion__header" type="button" aria-expanded="false">
+          <span>Section 4 – Create (~800 words)</span>
+          <span class="accordion__chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="accordion__panel" hidden>
+          <h3>The model</h3>
+          <p>Explain what your Python model does, what it takes in, what it outputs,
+             and how it supports decision-making or control.</p>
+
+          <h3>Milestones</h3>
+          <p>Describe what you did every ~2 weeks (planning, prototyping, testing,
+             integrating, final demo). A simple timeline or table is perfect.</p>
+
+          <h3>Testing</h3>
+          <ul>
+            <li>Include a test table: Input → Expected output → Actual output → Pass/Fail.</li>
+            <li>Include sensor testing and what-if simulations testing.</li>
+          </ul>
+
+          <h3>Problem &amp; solution</h3>
+          <p>Pick one meaningful technical issue (e.g. noisy sensor data, timing
+             bug) and show how you diagnosed and fixed it.</p>
+
+          <h3>Algorithm description</h3>
+          <ul>
+            <li>Inputs &amp; sampling rate.</li>
+            <li>Data cleaning / transformations / formulas.</li>
+            <li>Pseudocode or short code snippets showing the logic.</li>
+            <li>Outputs: predictions, risk scores, control signals.</li>
+            <li>Validation: sample results or comparisons that show it works.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="accordion" data-accordion>
+        <button class="accordion__header" type="button" aria-expanded="false">
+          <span>Section 5 – Evaluation (~300 words)</span>
+          <span class="accordion__chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="accordion__panel" hidden>
+          <h3>Critique</h3>
+          <ul>
+            <li>Does your system genuinely address the problem you identified?</li>
+            <li>How accurate and reliable are your sensors and model?</li>
+            <li>What would happen if this were deployed in a real forest?</li>
+          </ul>
+          <h3>Future iteration</h3>
+          <p>Describe realistic improvements – e.g. adding LoRaWAN, more sensors,
+             solar power, or better visualisation.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- STARTUP PLAN -->
+    <section id="startup-plan" class="card">
+      <h2>6. Getting Started – Your First 10 Steps</h2>
+      <ol class="steps">
+        <li><strong>Choose your project focus:</strong> fire risk, drought, canopy cover, biodiversity, pests…</li>
+        <li><strong>Select sensors:</strong> at least one digital + one analogue.</li>
+        <li><strong>Define outputs &amp; adaptive behaviour:</strong> what your device actually does.</li>
+        <li><strong>Write a research question</strong> that links the environment and data.</li>
+        <li><strong>Start investigation notes</strong> (context, existing solutions, design idea).</li>
+        <li><strong>Sketch the embedded system</strong> (by hand is fine at this stage).</li>
+        <li><strong>Draft your Python model idea</strong> – inputs, calculation, outputs.</li>
+        <li><strong>Plan at least two what-if scenarios</strong> (HL students).</li>
+        <li><strong>Describe the adaptive system</strong> you intend to build.</li>
+        <li><strong>Teacher checkpoint:</strong> get Ali to sign off before serious building/coding.</li>
+      </ol>
+    </section>
+
+    <!-- AI & LIBRARIES -->
+    <section id="ai-libraries" class="card">
+      <h2>7. Using AI &amp; Python Libraries Safely</h2>
+      <div class="grid grid-2">
+        <article class="callout callout--warning">
+          <h3>AI: what you <em>cannot</em> do</h3>
+          <ul>
+            <li>AI must <strong>not</strong> write your code, model, or report text.</li>
+            <li>No copying / pasting AI-generated artefacts into your project.</li>
+            <li>The SEC expects the project to be <strong>100% your own work</strong>.</li>
+          </ul>
+        </article>
+        <article class="callout callout--success">
+          <h3>AI: what you <em>can</em> do</h3>
+          <ul>
+            <li>Revise Python or Micro:bit concepts.</li>
+            <li>Ask for explanations of <strong>your own</strong> code errors.</li>
+            <li>Get help planning or restructuring your ideas.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="grid grid-2">
+        <article>
+          <h3>Safe Python libraries</h3>
+          <p>These are usually fine, if installed on school machines:</p>
+          <ul>
+            <li>Standard library modules: <code>math</code>, <code>random</code>, <code>json</code>, <code>csv</code>, <code>time</code>, <code>datetime</code>, <code>statistics</code>.</li>
+            <li><code>microbit</code> for your embedded system.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Avoid these</h3>
+          <p>Do <strong>not</strong> use:</p>
+          <ul>
+            <li>Machine-learning or AI libraries like <code>sklearn</code>, <code>tensorflow</code> etc.</li>
+            <li>Heavy GUI or game libraries such as <code>Pygame</code>, <code>PyQt</code>.</li>
+            <li>Any tool that “builds the model for you”. The algorithm must be yours.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- OFFICIAL BRIEF EMBED -->
+    <section id="official-brief" class="card">
+      <h2>8. Official SEC Coursework Brief</h2>
+      <p>
+        This is the full State Examinations Commission brief for the
+        <strong>Leaving Certificate Computer Science coursework 2025</strong>.
+        Scroll, zoom, or open it in a new tab if you prefer to read it there.
+      </p>
+
+      <div class="pdf-embed">
+        <object data="LCCS Brief.pdf"
+                type="application/pdf"
+                aria-label="Official LCCS Coursework Project Brief">
+          <p>
+            Your browser does not support embedded PDFs.
+            <a href="LCCS Brief.pdf">Download the coursework brief instead.</a>
+          </p>
+        </object>
+      </div>
+    </section>
+
+    <button type="button" class="back-to-top" aria-label="Back to top">
+      ↑
+    </button>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p>&copy; 2025–2026 ETSS Wicklow · Leaving Certificate Computer Science Project Guide.</p>
+  <p>Questions? Talk to <strong>Ali Aziz</strong> in class or via school email.</p>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  const navToggle = document.querySelector('.nav-toggle');
+  const primaryNav = document.getElementById('primary-nav');
+
+  navToggle.addEventListener('click', () => {
+    const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!expanded));
+    primaryNav.classList.toggle('primary-nav--open');
+  });
+
+  // Scrollspy for sidebar
+  const sections = document.querySelectorAll('main section[id]');
+  const sideLinks = document.querySelectorAll('.side-nav__list a');
+
+  function onScroll() {
+    let currentId = null;
+    sections.forEach(section => {
+      const rect = section.getBoundingClientRect();
+      if (rect.top <= 120 && rect.bottom >= 120) {
+        currentId = section.id;
+      }
+    });
+    if (!currentId) return;
+    sideLinks.forEach(link => {
+      link.classList.toggle('is-active', link.getAttribute('href') === '#' + currentId);
+    });
+  }
+  document.addEventListener('scroll', onScroll, { passive: true });
+
+  // Tabs component
+  document.querySelectorAll('[data-tabs]').forEach(tabRoot => {
+    const buttons = Array.from(tabRoot.querySelectorAll('[role="tab"]'));
+    const panels = Array.from(tabRoot.querySelectorAll('[role="tabpanel"]'));
+
+    function activateTab(button) {
+      buttons.forEach(btn => {
+        const selected = btn === button;
+        btn.setAttribute('aria-selected', String(selected));
+        btn.tabIndex = selected ? 0 : -1;
+      });
+      panels.forEach(panel => {
+        panel.hidden = panel.id !== button.getAttribute('aria-controls');
+      });
+    }
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => activateTab(btn));
+      btn.addEventListener('keydown', e => {
+        const idx = buttons.indexOf(btn);
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          activateTab(buttons[(idx + 1) % buttons.length]);
+          buttons[(idx + 1) % buttons.length].focus();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          activateTab(buttons[(idx - 1 + buttons.length) % buttons.length]);
+          buttons[(idx - 1 + buttons.length) % buttons.length].focus();
+        }
+      });
+    });
+  });
+
+  // Accordion
+  document.querySelectorAll('[data-accordion]').forEach(acc => {
+    const header = acc.querySelector('.accordion__header');
+    const panel = acc.querySelector('.accordion__panel');
+
+    header.addEventListener('click', () => {
+      const expanded = header.getAttribute('aria-expanded') === 'true';
+      header.setAttribute('aria-expanded', String(!expanded));
+      panel.hidden = expanded;
+    });
+  });
+
+  // Back to top button
+  const backToTop = document.querySelector('.back-to-top');
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', () => {
+    backToTop.classList.toggle('back-to-top--visible', window.scrollY > 400);
+  }, { passive: true });
+
+  // Theme toggle
+  const themeToggle = document.querySelector('.theme-toggle');
+  themeToggle.addEventListener('click', () => {
+    const isDark = document.body.classList.toggle('theme-dark');
+    if (!isDark) {
+      document.body.classList.add('theme-light');
+    } else {
+      document.body.classList.remove('theme-light');
+    }
+  });
+</script>
+</body>
+</html>
